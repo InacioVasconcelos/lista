@@ -1,0 +1,8 @@
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\lista\atividade1\obj\Debug\atividade1.csprojResolveAssemblyReference.cache
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\lista\atividade1\obj\Debug\atividade1.MainForm.resources
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\lista\atividade1\obj\Debug\atividade1.csproj.GenerateResource.Cache
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\lista\atividade1\bin\Debug\atividade1.exe.config
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\lista\atividade1\bin\Debug\atividade1.exe
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\lista\atividade1\bin\Debug\atividade1.pdb
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\lista\atividade1\obj\Debug\atividade1.exe
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\lista\atividade1\obj\Debug\atividade1.pdb
